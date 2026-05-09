@@ -1,0 +1,84 @@
+
+
+    
+    <div class="header">
+        <span id="page-title">物资库存</span>
+        <span class="version-tag">v12.0-stable</span>
+    </div>
+
+    
+    <div class="role-switcher">
+        <button class="role-btn active">L1 员工</button>
+        <button class="role-btn">L2 管理员</button>
+        <button class="role-btn">L3 配置员</button>
+    </div>
+
+    
+    <div id="view-L1" class="view-section l1-home">
+        <div class="welcome-text">艾培刚，今天有什么可以帮您？</div>
+        <div class="grid-container">
+            <div class="card"><span class="card-icon">🔵</span><div class="card-title">领用申请</div></div>
+            <div class="card"><span class="card-icon">🟢</span><div class="card-title">资产归还</div></div>
+            <div class="card"><span class="card-icon">🟠</span><div class="card-title">故障报修</div></div>
+            <div class="card"><span class="card-icon">⚫</span><div class="card-title">报废申请</div></div>
+            <div class="card"><span class="card-icon">🟣</span><div class="card-title">采购申请</div></div>
+            <div class="card"><span class="card-icon">📄</span><div class="card-title">我的进度</div></div>
+        </div>
+
+        <div class="progress-card" id="progressCard">
+            <div class="progress-header">
+                <span>📄 我的申请记录</span>
+                <span style="font-size:12px;color:#999;">点击展开/收起</span>
+            </div>
+            <div class="progress-list" id="progressList">
+                <div class="progress-item"><span class="status-dot" style="background:#52c41a;"></span>2026-05-09 领用申请：已通过</div>
+                <div class="progress-item"><span class="status-dot" style="background:#faad14;"></span>2026-05-10 故障报修：审批中</div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="view-L2" class="view-section asset-list" style="display:none;">
+        <div class="asset-item">
+            <div>
+                <div style="font-weight:bold;">HX02-ZC031-000004</div>
+                <div style="font-size:12px;color:#999;">检测线A - 电脑主机</div>
+            </div>
+            <span class="status-badge status-ok">闲置</span>
+        </div>
+        <div class="asset-item">
+            <div>
+                <div style="font-weight:bold;">HX02-ZC031-000005</div>
+                <div style="font-size:12px;color:#999;">办公区 - 打印机</div>
+            </div>
+            <span class="status-badge status-warn">维修中</span>
+        </div>
+    </div>
+
+    
+    <div id="view-L3" class="view-section config-panel" style="display:none;">
+        <h3 style="margin-top:0;">审批流与基础配置</h3>
+        <div class="form-group">
+            <label class="form-label">领用审批节点</label>
+            <select class="form-input">
+                <option>部门主管 -&gt; 资产管理员</option>
+                <option>直接由资产管理员审批</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label class="form-label">精臣打印机绑定 (JCZ)</label>
+            <input type="text" class="form-input">
+        </div>
+        <div class="form-group">
+            <label class="form-label">存放地点字典</label>
+            <textarea class="form-input">检测线A
+检测线B
+办公区
+仓库</textarea>
+        </div>
+    </div>
+
+    <div class="footer">榕江恒鑫机动车检测站 | Current Version: v12</div>
+
+    
+
